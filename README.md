@@ -1,4 +1,6 @@
 # fake-time
+:no_entry: [DEPRECATED] Microsoft added [TimeProvider](https://learn.microsoft.com/en-us/dotnet/api/system.timeprovider) in .NET 8, it is recommended to use this and the [FakeTimeProvider](https://learn.microsoft.com/en-us/dotnet/api/microsoft.extensions.time.testing.faketimeprovider) instead of this library.
+
 Fake Time is a set of utilities for controlling the passage of time during a test run.
 
 Useful scenarios for this library are:
